@@ -1,6 +1,6 @@
-# Noval OS Launcher - Noval OS Launcher 1.0.3 - Ambade Cosmic
+# Noval OS Launcher
 
-An iOS-inspired Android home screen with Material design - Material 3 Expressive design language yet keeping features and infusing transperaent glass / Aero components in Kotlin and Jetpack Compose. No ads, analytics or trackers, and no internet permission.
+An iOS-inspired Android home screen with Material design - Material 3 Expressive design language yet keeping features and infusing transparent glass / Aero components in Kotlin and Jetpack Compose. No ads, analytics or trackers, and no internet permission.
 
 Requires Android 12 (API 31) or later.
 
@@ -24,6 +24,8 @@ Judge smoothness on the release build; debug Compose builds are much slower.
 | `ui/{folder,applist,search,settings}` | The other surfaces |
 | `ui/common` | Springs, glass, squircle, icons |
 
+See [docs/ANALYSIS.md](docs/ANALYSIS.md) for what was learned from the reference launcher.
+
 ## Design language
 
 Icons, widgets, folders, the dock and every panel share three things, all defined in `ui/common`:
@@ -35,6 +37,19 @@ Icons, widgets, folders, the dock and every panel share three things, all define
 `WidgetCardView` makes other apps' widgets fit: it squares off their full-size backgrounds so only the launcher's
 curve shows, and reports widgets with no background so they get a glass card. Rounding that is part of a picture,
 or a card an app draws smaller than its widget, is left alone.
+
+## Home screen
+
+Hold empty space to edit: add or remove a page, or tap the dots for Edit Pages (reorder, hide, remove). Hold an
+icon for its menu, or keep dragging to move it. Settings has dark and tinted icons, large icons and notification
+badges (needs notification access; only the count per app is used).
+
+## Appearance, icons, widgets, wallpaper
+
+Light, dark, system or tinted icons (with a custom colour), a glass transparency slider and Material 3 Expressive
+controls in the system's colours. Icon packs in the common `appfilter.xml` format are listed in Settings. Widgets
+can be added from the picker or pinned by another app. A video or motion photo can be the wallpaper; its first
+three seconds loop without sound. Launch counts for "Frequently Used" are stored on the device only.
 
 ## Platform limits
 
