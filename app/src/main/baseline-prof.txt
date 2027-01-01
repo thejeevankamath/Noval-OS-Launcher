@@ -1,0 +1,2 @@
+HSPLdev/novalos/launcher/**->**(**)**
+Ldev/novalos/launcher/**;
