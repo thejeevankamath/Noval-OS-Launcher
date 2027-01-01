@@ -24,8 +24,6 @@ Judge smoothness on the release build; debug Compose builds are much slower.
 | `ui/{folder,applist,search,settings}` | The other surfaces |
 | `ui/common` | Springs, glass, squircle, icons |
 
-See [docs/ANALYSIS.md](docs/ANALYSIS.md) for what was learned from the reference launcher.
-
 ## Design language
 
 Icons, widgets, folders, the dock and every panel share three things, all defined in `ui/common`:
