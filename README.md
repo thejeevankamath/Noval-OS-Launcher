@@ -1,4 +1,4 @@
-# Noval OS Launcher
+# Noval OS Launcher - Noval OS Launcher 1.0.3 - Ambade Cosmic
 
 An iOS-inspired Android home screen with Material design - Material 3 Expressive design language yet keeping features and infusing transperaent glass / Aero components in Kotlin and Jetpack Compose. No ads, analytics or trackers, and no internet permission.
 
