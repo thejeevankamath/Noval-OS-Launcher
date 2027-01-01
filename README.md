@@ -1,6 +1,6 @@
 # Noval OS Launcher
 
-An iOS-style Android home screen in Kotlin and Jetpack Compose. No ads, analytics or trackers, and no internet permission.
+An iOS-inspired Android home screen with Material design - Material 3 Expressive design language yet keeping features and infusing transperaent glass / Aero components in Kotlin and Jetpack Compose. No ads, analytics or trackers, and no internet permission.
 
 Requires Android 12 (API 31) or later.
 
